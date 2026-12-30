@@ -1,0 +1,29 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Visual Studio / Xcode
+.vs/
+*.vcxproj.user
+*.sln
+*.suo
+*.user
+*.xcodeproj/
+*.xcworkspace/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Compiled binaries
+Interior_decorator
+Interior_decorator.exe
